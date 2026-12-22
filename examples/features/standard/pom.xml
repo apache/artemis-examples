@@ -67,8 +67,6 @@ under the License.
             <module>interceptor-amqp</module>
             <module>instantiate-connection-factory</module>
             <module>jms-bridge</module>
-            <module>jmx</module>
-            <module>jmx-ssl</module>
             <module>large-message</module>
             <module>last-value-queue</module>
             <module>management</module>
@@ -144,8 +142,6 @@ under the License.
             <module>interceptor-amqp</module>
             <module>instantiate-connection-factory</module>
             <module>jms-bridge</module>
-            <module>jmx</module>
-            <module>jmx-ssl</module>
             <module>large-message</module>
             <module>last-value-queue</module>
             <module>management</module>
