@@ -50,7 +50,6 @@ under the License.
             <module>clustered</module>
             <module>broker-connection</module>
             <module>connection-router</module>
-            <module>federation</module>
             <module>ha</module>
             <module>standard</module>
             <module>sub-modules</module>
@@ -63,7 +62,6 @@ under the License.
             <module>clustered</module>
             <module>broker-connection</module>
             <module>connection-router</module>
-            <module>federation</module>
             <module>ha</module>
             <module>standard</module>
             <module>sub-modules</module>
