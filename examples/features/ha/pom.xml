@@ -49,9 +49,6 @@ under the License.
          <modules>
             <module>application-layer-failover</module>
             <module>client-side-failoverlistener</module>
-            <module>colocated-failover</module>
-            <module>colocated-failover-scale-down</module>
-            <module>ha-policy-autobackup</module>
             <module>multiple-failover</module>
             <module>multiple-failover-failback</module>
             <module>non-transaction-failover</module>
@@ -70,9 +67,6 @@ under the License.
          <modules>
             <module>application-layer-failover</module>
             <module>client-side-failoverlistener</module>
-            <module>colocated-failover</module>
-            <module>colocated-failover-scale-down</module>
-            <module>ha-policy-autobackup</module>
             <module>multiple-failover</module>
             <module>multiple-failover-failback</module>
             <module>non-transaction-failover</module>

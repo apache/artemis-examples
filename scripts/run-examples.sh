@@ -134,8 +134,6 @@ cd shared-storage-static-cluster; mvn verify; cd ..
 cd $ARTEMIS_EXAMPLES_ROOT/examples/features/ha/
 cd application-layer-failover; mvn verify; cd ..
 cd client-side-failoverlistener; mvn verify; cd ..
-cd colocated-failover; mvn verify; cd ..
-cd colocated-failover-scale-down; mvn verify; cd ..
 cd ha-policy-autobackup; mvn verify; cd ..
 cd multiple-failover; mvn verify; cd ..
 cd multiple-failover-failback; mvn verify; cd ..
