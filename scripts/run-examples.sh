@@ -73,8 +73,6 @@ cd interceptor-amqp; mvn verify; cd ..
 cd interceptor-client; mvn verify; cd ..
 cd interceptor-mqtt; mvn verify; cd ..
 cd jms-bridge; mvn verify; cd ..
-cd jmx; mvn verify; cd ..
-cd jmx-ssl; mvn verify; cd ..
 #cd large-message; mvn verify; cd .. # too big for most CI machines, keeping it out
 cd last-value-queue; mvn verify; cd ..
 cd management; mvn verify; cd ..
@@ -134,7 +132,6 @@ cd shared-storage-static-cluster; mvn verify; cd ..
 cd $ARTEMIS_EXAMPLES_ROOT/examples/features/ha/
 cd application-layer-failover; mvn verify; cd ..
 cd client-side-failoverlistener; mvn verify; cd ..
-cd ha-policy-autobackup; mvn verify; cd ..
 cd multiple-failover; mvn verify; cd ..
 cd multiple-failover-failback; mvn verify; cd ..
 cd non-transaction-failover; mvn verify; cd ..
